@@ -11,6 +11,6 @@ I'm moving toward software engineering, cloud, and SCADA roles, and I'd like to 
 **Two truths and a lie:**
 1. I've been editing video since I was 13, starting on my PS4.
 2. I've lived in over 6 countries.
-3. I don't want you to connect with me on [LinkedIn]([[your-linkedin-url](https://www.linkedin.com/in/ilyasukhanov04/)](https://www.linkedin.com/in/ilyasukhanov04/)).
+3. I don't want you to connect with me on [LinkedIn]([https://www.linkedin.com/in/ilyasukhanov04/]).
 
 📫 [ilya.sukhanovv@gmail.com]
